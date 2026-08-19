@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELORIA — Parfums & Montres</title>
+<meta name="description" content="VELORIA — Parfums et montres d'exception pour elle et lui.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#home">VELORIA<span>•</span></a>
+  <nav>
+    <a href="#home">Accueil</a>
+    <a href="#shop">Collection</a>
+    <a href="#about">Maison</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="cart-btn" id="cartBtn">Panier <span id="cartCount">0</span></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="eyebrow">PARFUMS · TIMEPIECES · ELEGANCE</p>
+    <h1>L'élégance<br><em>à votre signature.</em></h1>
+    <p class="hero-text">Découvrez une sélection raffinée de parfums et de montres pensés pour celles et ceux qui aiment les détails qui font la différence.</p>
+    <a class="gold-btn" href="#shop">Découvrir la collection</a>
+  </div>
+</section>
+
+<section class="intro">
+  <p class="eyebrow">LA MAISON VELORIA</p>
+  <h2>Le luxe n'a pas besoin<br><em>d'en faire trop.</em></h2>
+  <p>Des pièces choisies pour leur caractère, leur présence et leur élégance. Une boutique imaginée pour accompagner chaque style.</p>
+</section>
+
+<section class="categories">
+  <a href="#shop" class="category category-perfume">
+    <div><span>01</span><h3>Parfums</h3><p>Pour elle & lui</p></div>
+  </a>
+  <a href="#shop" class="category category-watch">
+    <div><span>02</span><h3>Montres</h3><p>Le temps, avec style</p></div>
+  </a>
+</section>
+
+<section class="shop" id="shop">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">LA COLLECTION</p>
+      <h2>Pièces sélectionnées</h2>
+    </div>
+    <div class="filters">
+      <button class="filter active" data-filter="all">Tout</button>
+      <button class="filter" data-filter="parfum">Parfums</button>
+      <button class="filter" data-filter="watch">Montres</button>
+    </div>
+  </div>
+  <div class="products" id="products"></div>
+</section>
+
+<section class="banner">
+  <div>
+    <p class="eyebrow">SIGNATURE VELORIA</p>
+    <h2>Votre style.<br><em>Votre signature.</em></h2>
+    <a href="#shop" class="outline-btn">Explorer</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <p class="eyebrow">NOTRE PHILOSOPHIE</p>
+  <h2>Des objets qui<br><em>racontent quelque chose.</em></h2>
+  <p>VELORIA associe l'univers du parfum et celui de l'horlogerie dans une esthétique intemporelle. Notre sélection évoluera au fil du temps pour accueillir de nouvelles pièces et de nouvelles catégories.</p>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="footer-brand"><div class="logo">VELORIA<span>•</span></div><p>PARFUMS · TIMEPIECES · ELEGANCE</p></div>
+  <div><h4>Navigation</h4><a href="#home">Accueil</a><a href="#shop">Collection</a><a href="#about">La Maison</a></div>
+  <div><h4>Contact</h4><a href="mailto:contact@veloria.example">contact@veloria.example</a><a href="#" id="whatsappLink">WhatsApp</a></div>
+  <div><h4>Suivez-nous</h4><a href="#">Instagram</a><a href="#">TikTok</a></div>
+  <div class="copyright">© 2026 VELORIA. Tous droits réservés.</div>
+</footer>
+
+<aside class="cart" id="cart">
+  <div class="cart-head"><h3>Votre panier</h3><button id="closeCart">×</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-bottom">
+    <div class="total"><span>Total</span><strong id="cartTotal">0 DA</strong></div>
+    <button class="gold-btn full" id="checkout">Passer commande</button>
+    <p class="tiny">Commande par contact — aucun paiement en ligne n'est requis dans cette version.</p>
+  </div>
+</aside>
+<div class="backdrop" id="backdrop"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
